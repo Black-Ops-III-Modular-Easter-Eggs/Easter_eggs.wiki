@@ -10,10 +10,10 @@ Step 1:
 Drag & Drop the contents of the .rar inside of your Black Ops III root folder.
 
 Step 2:
-Inside radiant (if opened, reload prefabs), go into _Sphynx/Modular_step_1 and drag `_spx_modul_pickup_step_1` into your map.
+Inside radiant (if radiant is open, reload prefabs), go into _Sphynx/Modular_step_1 and drag `_spx_modul_pickup_step_1` into your map.
 
 Step 3:
-Change the model to whatever you want,
+Change the model to whatever you want, and change the KVPs accordingly.
 ```
 
 # Code
